@@ -1,8 +1,16 @@
-# 👋 Hi, I'm Ritik Kumar
+# Hi, I'm Ritik Kumar 👋
+M.Sc. Data Science, AI & Digital Business | Machine Learning | Deep Learning | Computer Vision | Explainable AI  
 
-🎓 Master’s student in Data Science, Artificial Intelligence & Digital Business – GISMA University, Potsdam  
-💡 Learning Python, Machine Learning, Deep Learning, NLP, and AI product development  
-🚀 Preparing for real-world projects in NLP, computer vision, and model deployment  
-🌍 Open to English-speaking AI/Data Science roles in Germany and across Europe
+📍 Based in Berlin, Germany | Open to AI/Data Science roles in Germany & Europe  
 
-📌 Stay tuned — new projects will be uploaded soon!
+## 🛠 Skills
+- **Languages:** Python, SQL, C++, Java
+- **ML/DL Frameworks:** TensorFlow, PyTorch, Scikit-learn, XGBoost
+- **Tools:** Pandas, NumPy, Matplotlib, MNE, Google Cloud, Docker
+
+## 📂 Featured Projects
+- [EEG Classification with Multi-Scale CNN & SHAP](link-to-repo)
+- [Image Classification with ResNet50 Transfer Learning](link-to-repo)
+
+## 📫 Connect with me:
+[LinkedIn](https://linkedin.com/in/ritik-kumar-229857364) | [Email](mailto:ritikk079@gmail.com)
