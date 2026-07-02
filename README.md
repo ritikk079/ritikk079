@@ -10,7 +10,6 @@ M.Sc. Data Science, AI & Digital Business | Machine Learning | Deep Learning | C
 
 ## 📂 Featured Projects
 - [EEG Classification with Multi-Scale CNN & SHAP](link-to-repo)
-- [Image Classification with ResNet50 Transfer Learning](link-to-repo)
 
 ## 📫 Connect with me:
 [LinkedIn](https://linkedin.com/in/ritik-kumar-229857364) | [Email](mailto:ritikk079@gmail.com)
