@@ -1,15 +1,17 @@
-# Hi, I'm Ritik Kumar 👋
-M.Sc. Data Science, AI & Digital Business | Machine Learning | Deep Learning | Computer Vision | Explainable AI  
+Hi, I'm Ritik Kumar 👋
 
-📍 Based in Berlin, Germany | Open to AI/Data Science roles in Germany & Europe  
+Data Analyst | SQL, Python, Power BI & Tableau
 
-## 🛠 Skills
-- **Languages:** Python, SQL, C++, Java
-- **ML/DL Frameworks:** TensorFlow, PyTorch, Scikit-learn, XGBoost
-- **Tools:** Pandas, NumPy, Matplotlib, MNE, Google Cloud, Docker
+📍 Based in Berlin, Germany | Open to Data Analyst roles in Germany & Europe
 
-## 📂 Featured Projects
-- [EEG Classification with Multi-Scale CNN & SHAP](link-to-repo)
+🛠 Skills
+Data Analysis & BI: SQL (Joins, Aggregations, Window Functions), Power BI, Tableau, Metabase, Excel
+Programming: Python (Pandas, NumPy, Matplotlib), Statistical Analysis, EDA
+Tools: Git, Jupyter, Google Colab, DB Browser for SQLite
+📂 Featured Project
 
-## 📫 Connect with me:
-[LinkedIn](https://linkedin.com/in/ritik-kumar-229857364) | [Email](mailto:ritikk079@gmail.com)
+E-Commerce Operations Analytics (SQL + Power BI) End-to-end analysis of 100k+ e-commerce orders — SQL for data validation and business analysis, Power BI for an interactive dashboard. Key finding: late deliveries correlate with a 40% drop in customer review scores.
+
+📫 Connect with me
+
+LinkedIn | Email
