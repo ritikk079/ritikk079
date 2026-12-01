@@ -1,6 +1,6 @@
 # Hi, I'm Ritik Kumar 👋
 
-**Data Analyst | SQL, Python, Power BI & Tableau**
+**Junior Data Analyst | SQL, Python, Power BI & Tableau**
 
 📍 Based in Berlin, Germany | Open to Data Analyst roles in Germany & Europe
 
