@@ -1,6 +1,6 @@
 # Hi, I'm Ritik Kumar 👋
 
-**Junior Data Analyst | SQL, Python, Power BI & Tableau**
+**Data Analyst | Operations & E-Commerce | SQL, Python, Power BI**
 
 📍 Based in Berlin, Germany | Open to Data Analyst roles in Germany & Europe
 
@@ -8,9 +8,14 @@
 
 - **Data Analysis & BI:** SQL (Joins, Aggregations, Window Functions), Power BI, Tableau, Metabase, Excel
 - **Programming:** Python (Pandas, NumPy, Matplotlib), Statistical Analysis, EDA
-- **Tools:** Git, Jupyter, Google Colab, DB Browser for SQLite
+- **AI:** LLM API (Gemini), AI evaluation, A/B test analysis
+- **Tools:** Git, GitHub Actions, Jupyter, Google Colab, DB Browser for SQLite
 
 ## 📂 Featured Projects
+
+**[Trusted Metrics: an AI analyst that only answers with certified numbers (Python, SQL, LLM)](https://github.com/ritikk079/trusted-metrics)** | [Live dashboard](https://ritikk079.github.io/trusted-metrics/dashboard.html)
+
+The AI picks one of 12 tested metrics or refuses. In one run of 40 questions on the real (obfuscated) Google Merchandise Store sample, it scored 39, against 22 for an AI writing its own SQL, mainly through correct refusals.
 
 **[Returns Flow: how long until a returned parcel can be sold again? (SQL + Python)](https://github.com/ritikk079/returns-flow)** | [Live dashboard](https://ritikk079.github.io/returns-flow/dashboard.html)
 
