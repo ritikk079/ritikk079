@@ -10,7 +10,11 @@
 - **Programming:** Python (Pandas, NumPy, Matplotlib), Statistical Analysis, EDA
 - **Tools:** Git, Jupyter, Google Colab, DB Browser for SQLite
 
-## 📂 Featured Project
+## 📂 Featured Projects
+
+**[Returns Flow: how long until a returned parcel can be sold again? (SQL + Python)](https://github.com/ritikk079/returns-flow)** | [Live dashboard](https://ritikk079.github.io/returns-flow/dashboard.html)
+
+Analysis of 12,000 synthetic returns: SQL data checks that find all 150 planted scan errors, time per step (median and P90), daily backlog and the value of stock waiting, plus an interactive dashboard tested against the SQL results.
 
 **[E-Commerce Operations Analytics (SQL + Power BI)](https://github.com/ritikk079/Ecommerce-operations-analytics)**
 
