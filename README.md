@@ -1,30 +1,30 @@
-# Hi, I'm Ritik Kumar 👋
+# Ritik Kumar
 
-**Data Analyst | Operations & E-Commerce | SQL, Python, Power BI**
+Data Analyst · Operations & E-Commerce · SQL, Python, Power BI, dbt · Berlin, Germany
 
-📍 Based in Berlin, Germany | Open to Data Analyst roles in Germany & Europe
+M.Sc. in Data Science. I work part-time in a Berlin 3PL fulfilment centre, where I build the Metabase SQL that managers plan with: a weekly order forecast for daily headcount (about 95% accurate outside unannounced merchant campaigns) and monthly productivity benchmarks for hiring and training. Open to Data Analyst roles in Germany and Europe.
 
-## 🛠 Skills
+## Projects
 
-- **Data Analysis & BI:** SQL (Joins, Aggregations, Window Functions), Power BI, Tableau, Metabase, Excel
-- **Programming:** Python (Pandas, NumPy, Matplotlib), Statistical Analysis, EDA
-- **AI:** LLM API (Gemini), AI evaluation, A/B test analysis
-- **Tools:** Git, GitHub Actions, Jupyter, Google Colab, DB Browser for SQLite
+**[Trusted Metrics](https://github.com/ritikk079/trusted-metrics)**: an AI analyst that answers only through 12 tested metric definitions and refuses the rest. In one run of 40 test questions on 360,129 real (obfuscated) Google Merchandise Store sessions, it scored 39, against 22 for a Gemini model writing its own SQL. 14 automated tests run in GitHub Actions. Python, SQL, Gemini API. [Live dashboard](https://ritikk079.github.io/trusted-metrics/dashboard.html)
 
-## 📂 Featured Projects
+**[Deutsche Bahn Arrival Reliability](https://github.com/ritikk079/db-delays)**: 16.4 million planned arrivals at 100 large German stations, analysed in DuckDB. 23.5% ran 6+ minutes late (48.8% in long distance), and the monthly results track Deutsche Bahn's own figures (correlation 0.99). Python, DuckDB, scikit-learn. [Live page](https://ritikk079.github.io/db-delays/)
 
-**[Trusted Metrics: an AI analyst that only answers with certified numbers (Python, SQL, LLM)](https://github.com/ritikk079/trusted-metrics)** | [Live dashboard](https://ritikk079.github.io/trusted-metrics/dashboard.html)
+**[Stock Priority](https://github.com/ritikk079/stock-priority)**: ABC-XYZ classification of 4,706 products from 1.07 million invoice lines. 110 products with high value and steady demand bring 14.7% of sales, so they are first in line to count and restock. pandas and dbt on BigQuery give identical results. [Tableau Public](https://public.tableau.com/app/profile/ritik.kumar1567/viz/Stockpriority/Stockpriority) · [Dashboard](https://ritikk079.github.io/stock-priority/)
 
-The AI picks one of 12 tested metrics or refuses. In one run of 40 questions on the real (obfuscated) Google Merchandise Store sample, it scored 39, against 22 for an AI writing its own SQL, mainly through correct refusals.
+**[E-Commerce Operations Analytics](https://github.com/ritikk079/Ecommerce-operations-analytics)**: about 100,000 Olist orders in SQL and Power BI. Late orders were rated 2.27 out of 5 against 4.29 for on-time or early orders; the data shows a correlation and cannot prove the cause. 5 DAX measures are checked against the SQL results.
 
-**[Returns Flow: how long until a returned parcel can be sold again? (SQL + Python)](https://github.com/ritikk079/returns-flow)** | [Live dashboard](https://ritikk079.github.io/returns-flow/dashboard.html)
+**[Returns Flow](https://github.com/ritikk079/returns-flow)**: 12,000 synthetic returns. SQL data checks found all 150 planted scan errors with no false alarms. SQL, Python, SQLite. [Live dashboard](https://ritikk079.github.io/returns-flow/dashboard.html)
 
-Analysis of 12,000 synthetic returns: SQL data checks that find all 150 planted scan errors, time per step (median and P90), daily backlog and the value of stock waiting, plus an interactive dashboard tested against the SQL results.
+Also: [EEG-MultiScale-CNN-SHAP](https://github.com/ritikk079/EEG-MultiScale-CNN-SHAP), an academic exercise on EEG signals with a 1D CNN and SHAP.
 
-**[E-Commerce Operations Analytics (SQL + Power BI)](https://github.com/ritikk079/Ecommerce-operations-analytics)**
+## Skills
 
-Analysis of ~100,000 e-commerce orders: SQL for data validation and business analysis, Power BI for the dashboard. Key finding: late orders average 2.27/5 in reviews versus 4.29/5 for on-time or early orders.
+- Analysis and BI: SQL (joins, aggregations, window functions), Power BI (DAX), Tableau, Metabase, Excel
+- Data modelling and pipelines: dbt, BigQuery, DuckDB, SQLite
+- Python: pandas, NumPy, scikit-learn, Matplotlib
+- AI and engineering: Gemini API, AI evaluation, A/B test analysis, Git, GitHub Actions
 
-## 📫 Connect with me
+## Contact
 
 [LinkedIn](https://linkedin.com/in/ritik-kumar-229857364)
