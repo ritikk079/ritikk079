@@ -24,4 +24,4 @@ More projects are in my [repositories](https://github.com/ritikk079?tab=reposito
 
 ## Contact
 
-[LinkedIn](https://linkedin.com/in/ritik-kumar-229857364)
+[Website](https://ritikk079.github.io/) · [LinkedIn](https://linkedin.com/in/ritik-kumar-229857364)
