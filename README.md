@@ -11,11 +11,9 @@ English fluent, German A2 · One month's notice
 - [E-Commerce Operations Analytics](https://github.com/ritikk079/Ecommerce-operations-analytics): late orders were rated 2.27 out of 5, against 4.29 for on-time or early ones
 - [Stock Priority](https://github.com/ritikk079/stock-priority): 110 of 4,706 products to count and restock first
 - [Deutsche Bahn Arrival Reliability](https://github.com/ritikk079/db-delays): 23.5% of planned arrivals at 100 large stations ran 6+ minutes late
-- [Trusted Metrics](https://github.com/ritikk079/trusted-metrics): an AI analyst that answers only from tested metric definitions
-- [German Electricity Demand Forecasting](https://github.com/ritikk079/german-load-forecast): day-ahead demand forecasts for Germany
-- [Returns Flow](https://github.com/ritikk079/returns-flow): how long returned parcels take to be sellable again (synthetic data)
+- [Trusted Metrics](https://github.com/ritikk079/trusted-metrics): an AI analyst that answers only from tested metric definitions, 39 of 40 test questions right in one run
 
-Other: [EEG-MultiScale-CNN-SHAP](https://github.com/ritikk079/EEG-MultiScale-CNN-SHAP): academic exercise on EEG signals
+More projects are in my [repositories](https://github.com/ritikk079?tab=repositories).
 
 ## Skills
 
