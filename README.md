@@ -12,6 +12,8 @@ M.Sc. in Data Science. I work part-time in a Berlin 3PL fulfilment centre, where
 
 **[Stock Priority](https://github.com/ritikk079/stock-priority)**: ABC-XYZ classification of 4,706 products from 1.07 million invoice lines. 110 products with high value and steady demand bring 14.7% of sales, so they are first in line to count and restock. pandas and dbt on BigQuery give identical results. [Tableau Public](https://public.tableau.com/app/profile/ritik.kumar1567/viz/Stockpriority/Stockpriority) · [Dashboard](https://ritikk079.github.io/stock-priority/)
 
+**[German Electricity Demand Forecasting](https://github.com/ritikk079/german-load-forecast)**: day-ahead demand for Germany, tested over 365 days. Amazon's pretrained Chronos-2 reached 2.97% average error, against 3.45% for LightGBM and 4.05% for the official SMARD forecast, which may use different information. Python, Chronos-2, LightGBM.
+
 **[E-Commerce Operations Analytics](https://github.com/ritikk079/Ecommerce-operations-analytics)**: about 100,000 Olist orders in SQL and Power BI. Late orders were rated 2.27 out of 5 against 4.29 for on-time or early orders; the data shows a correlation and cannot prove the cause. 5 DAX measures are checked against the SQL results.
 
 **[Returns Flow](https://github.com/ritikk079/returns-flow)**: 12,000 synthetic returns. SQL data checks found all 150 planted scan errors with no false alarms. SQL, Python, SQLite. [Live dashboard](https://ritikk079.github.io/returns-flow/dashboard.html)
@@ -22,7 +24,7 @@ Also: [EEG-MultiScale-CNN-SHAP](https://github.com/ritikk079/EEG-MultiScale-CNN-
 
 - Analysis and BI: SQL (joins, aggregations, window functions), Power BI (DAX), Tableau, Metabase, Excel
 - Data modelling and pipelines: dbt, BigQuery, DuckDB, SQLite
-- Python: pandas, NumPy, scikit-learn, Matplotlib
+- Python: pandas, NumPy, scikit-learn, Matplotlib, LightGBM, time series forecasting
 - AI and engineering: Gemini API, AI evaluation, A/B test analysis, Git, GitHub Actions
 
 ## Contact
