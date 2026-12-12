@@ -4,7 +4,7 @@ Data Analyst · Operations & E-Commerce · Berlin, Germany
 
 M.Sc. in Data Science. I work part-time in a Berlin fulfilment centre, where I build the Metabase SQL that managers use to plan headcount, hiring and training. Open to Data Analyst roles in Germany and Europe.
 
-English fluent, German A2 · One month's notice
+English fluent, German A2 ·
 
 ## Projects
 
